@@ -54,13 +54,12 @@ INSERT INTO tags (name) VALUES
   ('tools');
 
 INSERT INTO bookmark_tags (bookmark_id, tag_id) VALUES
-  (1, 1),  -- MDN Web Docs      → javascript
-  (1, 2),  -- MDN Web Docs      → css
-  (2, 3),  -- PostgreSQL Docs   → databases
-  (3, 1),  -- JavaScript.info   → javascript
-  (4, 2),  -- CSS Tricks        → css
-  (4, 4),  -- CSS Tricks        → tools
-  (5, 3),  -- DB Fiddle         → databases
-  (7, 4);  -- Excalidraw        → tools
-  -- bookmarks 6 (Figma) and 8 (Node.js Docs) have no tags
-  -- users 4 (dave_r) and 5 (emma_t) have no bookmarks
+  (1, 1),  -- MDN Web Docs       javascript
+  (1, 2),  -- MDN Web Docs       css
+  (2, 3),  -- PostgreSQL Docs    databases
+  (3, 1),  -- JavaScript.info    javascript
+  (4, 2),  -- CSS Tricks         css
+  (4, 4),  -- CSS Tricks         tools
+  (5, 3),  -- DB Fiddle          databases
+  (7, 4);  -- Excalidraw         tools
+
